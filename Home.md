@@ -18,7 +18,7 @@ This demo includes:
 5. Room Database library
 
 ### Demo
-![Demo](https://i.imgur.com/5J3JKk5.gif)
+![Demo](https://github.com/HarinTrivedi/Blogs-Thinking_Material/blob/master/showcase/demo.gif)
 
 
 References:
